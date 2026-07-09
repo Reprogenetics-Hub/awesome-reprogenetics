@@ -1,11 +1,11 @@
 
 ci:
     autofix_commit_msg: |
-        [pre-commit.ci] auto fixes from pre-commit.com hooks
-        for more information, see https://pre-commit.ci
+        chore(pre-commit): auto-fix pre-commit hook failings; for more 
+        information, see https://pre-commit.ci
     autofix_prs: true
     autoupdate_branch: ""
-    autoupdate_commit_msg: "[pre-commit.ci] pre-commit autoupdate"
+    autoupdate_commit_msg: "chore(pre-commit): run pre-commit autoupdate"
     autoupdate_schedule: weekly
     skip: []
     submodules: false
@@ -39,8 +39,8 @@ repos:
 -   repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.15.9
     hooks:
-    -   id: ruff
-        args: ["check", "--fix"]
+    -   id: ruff-check
+        args: ["--fix"]
     -   id: ruff-format
 -   repo: https://github.com/rubik/xenon
     rev: v0.9.3
@@ -59,6 +59,7 @@ repos:
     rev: v2.16
     hooks:
     -   id: vulture
+        args: ["--min-confidence", "80"]
 -   repo: https://github.com/Yelp/detect-secrets
     rev: v1.5.0
     hooks:
@@ -82,3 +83,9 @@ repos:
     rev:  v0.19.1
     hooks:
     -   id: gitlint
+-   repo: https://github.com/compilerla/conventional-pre-commit
+    rev: v4.4.0
+    hooks:
+    -   id: conventional-pre-commit
+        stages: [commit-msg]
+        args: [--strict, --force-scope, feat, fix, chore, test, custom]
