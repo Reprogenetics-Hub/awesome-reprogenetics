@@ -1,5 +1,6 @@
 
 [default.extend-words]
+NAM = "NAM"  # National Academy of Medicine
 # words that should not be corrected
 
 
