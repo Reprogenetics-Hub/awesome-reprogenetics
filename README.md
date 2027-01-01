@@ -172,6 +172,8 @@ The Reprogenetics Institute (formerly the Berkeley Genomics Project) has publish
 
 Notice anything missing that would be a good fit? If interested in contributing, please see the [contributing file](./CONTRIBUTING.md) for further direction.
 
+If you find this list useful, please consider starring the repository.
+
 ## Code of Conduct
 
 Please see the [code of conduct](./CODE_OF_CONDUCT.md).
