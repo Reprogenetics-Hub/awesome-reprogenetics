@@ -15,18 +15,3 @@ updates:
       separator: "-"
     labels:
       - "Automation"
-  - package-ecosystem: "uv"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "sunday"
-      time: "10:00"
-      timezone: "America/Denver"
-    reviewers:
-      - "O957"
-    assignees:
-      - "O957"
-    pull-request-branch-name:
-      separator: "-"
-    labels:
-      - "Dependencies"

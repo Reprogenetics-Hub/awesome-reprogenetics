@@ -2,13 +2,13 @@
 
 A curated[^curation_details] list of awesome resources on reprogenetics[^definition_reprogenetics].
 
-![](./assets/reprogenetics.png) [^image_attribution]
+![](./assets/reprogenetics.jpg) [^image_attribution]
 
 [^definition_reprogenetics]: **Reprogenetics** is the fusion of [reproductive technologies](https://en.wikipedia.org/wiki/Assisted_reproductive_technology 'Assisted reproductive technology') and [genetics](https://en.wikipedia.org/wiki/Genetics 'Genetics'), allowing prospective parents to influence the genetic makeup of their children through technologies such as [in vitro fertilization](https://en.wikipedia.org/wiki/In_vitro_fertilisation 'In vitro fertilisation'), [preimplantation genetic testing](https://en.wikipedia.org/wiki/Preimplantation_genetic_diagnosis 'Preimplantation genetic diagnosis'), [polygenic embryo screening](https://en.wikipedia.org/wiki/Embryo_profiling 'Embryo profiling'), [in vitro gametogenesis](https://en.wikipedia.org/wiki/In_vitro_gametogenesis 'In vitro gametogenesis'), and [human germline genome editing](https://en.wikipedia.org/wiki/Human_germline_engineering 'Human germline engineering'). The term was coined by Princeton biologist [Lee M. Silver](https://en.wikipedia.org/wiki/Lee_M._Silver 'Lee M. Silver') in his 1997 book *Remaking Eden* to distinguish individual-choice reproductive applications of genetic technology from coercive 20th-century [eugenics](https://en.wikipedia.org/wiki/Eugenics 'Eugenics'). On Wikipedia, *Reprogenetics* now redirects to [New eugenics](https://en.wikipedia.org/wiki/New_eugenics 'New eugenics'), which is described as advocating "enhancing human characteristics and capacities through the use of reproductive technology and human genetic engineering." CITATION: Wikipedia contributors. "New eugenics." Wikipedia. Last modified March 8, 2026. Accessed April 27, 2026..
 
-[^curation_details]: This list follows specific scoping guidelines, anchored on the framing used by the Berkeley Genomics Project (reproductive choice, polygenic screening, in vitro gametogenesis, and germline engineering as a continuum). **Foundational Articles & Roadmaps** points to canonical conceptual essays defining the field. **Reproductive Technologies & Methods** covers IVF, PGT, IVG, iterated embryo selection, and germline engineering pipelines. **Polygenic Embryo Screening** covers PGT-P science, services, and critiques. **Germline Engineering & Heritable Editing** covers heritable human genome editing science and governance. **Companies** lists clinical and direct-to-consumer reprogenetics labs. **Research Organizations & Initiatives** lists labs, projects, and advocacy groups. **Ethics & Policy** covers governance frameworks and bioethics literature. **Books** covers accessible long-form treatments. **Journals** covers venues most likely to publish reprogenetics research. **Events** covers recurring venues. Clinical-only PGT detail is intentionally light because it is covered by awesome-preimplantation-genetic-diagnosis; CRISPR tooling detail is intentionally light because it is covered by awesome-genetic-engineering.
+[^curation_details]: This list follows specific scoping guidelines, anchored on the framing used by the Reprogenetics Institute, formerly the Berkeley Genomics Project (reproductive choice, polygenic screening, in vitro gametogenesis, and germline engineering as a continuum). **Foundational Articles & Roadmaps** points to canonical conceptual essays defining the field. **Reproductive Technologies & Methods** covers IVF, PGT, IVG, iterated embryo selection, and germline engineering pipelines. **Polygenic Embryo Screening** covers PGT-P science, services, and critiques. **Germline Engineering & Heritable Editing** covers heritable human genome editing science and governance. **Companies** lists clinical and direct-to-consumer reprogenetics labs. **Research Organizations & Initiatives** lists labs, projects, and advocacy groups. **Ethics & Policy** covers governance frameworks and bioethics literature. **Books** covers accessible long-form treatments. **Journals** covers venues most likely to publish reprogenetics research. **Events** covers recurring venues. Clinical-only PGT detail is intentionally light because it is covered by awesome-preimplantation-genetic-diagnosis; CRISPR tooling detail is intentionally light because it is covered by awesome-genetic-engineering.
 
-[^image_attribution]: Image via Wikimedia Commons (Public domain), credit: NIAID / Ryan Kissinger. Source: <https://commons.wikimedia.org/wiki/File:Human_Blastocyst_(NIH_BioArt_209_-_630577).png>.
+[^image_attribution]: Image: [Embriones bovinos](https://commons.wikimedia.org/wiki/File:EMBRIONES_BOVINOS.jpg) by Aspron, via Wikimedia Commons, released into the public domain. Cropped to a banner from the original. Image Description: a micrograph of early mammalian (bovine) embryos.
 
 ## Contents
 
@@ -27,18 +27,18 @@ A curated[^curation_details] list of awesome resources on reprogenetics[^definit
 
 ## Foundations
 
-### Berkeley Genomics Project Essays
+### Reprogenetics Institute Essays
 
-The Berkeley Genomics Project has published a small library of essays that, taken together, sketch the case, methods, and policy landscape for reprogenetics.
+The Reprogenetics Institute (formerly the Berkeley Genomics Project) has published a small library of essays that, taken together, sketch the case, methods, and policy landscape for reprogenetics.
 
-- [Genomic Emancipation](https://berkeleygenomics.org/articles/Genomic_emancipation.html)[^reprogenetics-genomic-emancipation] - Framing essay arguing that access to germline genomic engineering is a matter of reproductive autonomy and human flourishing.
-- [The Principle of Genomic Liberty](https://berkeleygenomics.org/articles/The_principle_of_genomic_liberty.html) - Articulation of a foundational principle for reprogenetics policy.
-- [Methods for Strong Human Germline Engineering](https://berkeleygenomics.org/articles/Methods_for_strong_human_germline_engineering.html) - Survey of technical pathways from current PGT through iterated embryo selection to direct germline editing.
-- [Visual Roadmap to Strong Human Germline Engineering](https://berkeleygenomics.org/articles/Visual_roadmap_to_strong_human_germline_engineering.html) - Illustrated milestones and dependencies for moving from current to strong germline engineering capabilities.
+- [Genomic Emancipation](https://reprogeneticsinstitute.org/articles/Genomic_emancipation.html)[^reprogenetics-genomic-emancipation] - Framing essay arguing that access to germline genomic engineering is a matter of reproductive autonomy and human flourishing.
+- [The Principle of Genomic Liberty](https://reprogeneticsinstitute.org/articles/The_principle_of_genomic_liberty.html) - Articulation of a foundational principle for reprogenetics policy.
+- [Methods for Strong Human Germline Engineering](https://reprogeneticsinstitute.org/articles/Methods_for_strong_human_germline_engineering.html) - Survey of technical pathways from current PGT through iterated embryo selection to direct germline editing.
+- [Visual Roadmap to Strong Human Germline Engineering](https://reprogeneticsinstitute.org/articles/Visual_roadmap_to_strong_human_germline_engineering.html) - Illustrated milestones and dependencies for moving from current to strong germline engineering capabilities.
 - [Some Reprogenetics-Related Projects You Could Help With](https://reprogeneticsinstitute.org/articles/Some_reprogenetics_related_projects_you_could_help_with.html) - Concrete project list spanning science, tooling, policy, and communication.
-- [Policy Recommendations Regarding Reproductive Technology](https://berkeleygenomics.org/articles/Policy_recommendations_regarding_reproductive_technology.html) - Suggested regulatory and institutional reforms to enable safe, accessible reprogenetics.
-- [Chromosome Identification Methods](https://berkeleygenomics.org/articles/Chromosome_identification_methods.html) - Technical primer on chromosomal screening relevant to PGT and germline workflows.
-- [The Vision of Bill Thurston](https://berkeleygenomics.org/articles/The_vision_of_Bill_Thurston.html) - Inspirational/philosophical companion piece on long-horizon scientific ambition.
+- [Policy Recommendations Regarding Reproductive Technology](https://reprogeneticsinstitute.org/articles/Policy_recommendations_regarding_reproductive_technology.html) - Suggested regulatory and institutional reforms to enable safe, accessible reprogenetics.
+- [Chromosome Identification Methods](https://reprogeneticsinstitute.org/articles/Chromosome_identification_methods.html) - Technical primer on chromosomal screening relevant to PGT and germline workflows.
+- [The Vision of Bill Thurston](https://reprogeneticsinstitute.org/articles/The_vision_of_Bill_Thurston.html) - Inspirational/philosophical companion piece on long-horizon scientific ambition.
 
 ### Other Conceptual Anchors
 
@@ -115,7 +115,7 @@ The Berkeley Genomics Project has published a small library of essays that, take
 
 ## Organizations
 
-- [Berkeley Genomics Project](https://berkeleygenomics.org) - Advocacy and writing organization focused on safe, accessible germline genomic engineering; primary anchor for this list.
+- [Reprogenetics Institute](https://reprogeneticsinstitute.org) - Research, communication, and organizing to build the reprogenetics sector toward safe, accessible, and strong germline genomic engineering (formerly the Berkeley Genomics Project); primary anchor for this list.
 - [Innovative Genomics Institute (IGI)](https://innovativegenomics.org) - UC Berkeley/UCSF center for genome engineering, including human germline-editing research.
 - [Center for Genetics and Society](https://www.geneticsandsociety.org) - Public-interest watchdog and analysis group on human biotechnology.
 - [Nuffield Council on Bioethics](https://www.nuffieldbioethics.org) - UK bioethics council with influential reports on genome editing and reproductive technology.
@@ -176,7 +176,7 @@ Notice anything missing that would be a good fit? If interested in contributing,
 
 Please see the [code of conduct](./CODE_OF_CONDUCT.md).
 
-[^reprogenetics-genomic-emancipation]: Part of the Berkeley Genomics Project essay series advancing what it calls the principle of genomic liberty. For the contrasting cautionary tradition, compare the Center for Genetics and Society and the Council of Europe's Oviedo Convention, which restricts heritable germline modification.
+[^reprogenetics-genomic-emancipation]: Part of the Reprogenetics Institute essay series advancing what it calls the principle of genomic liberty. For the contrasting cautionary tradition, compare the Center for Genetics and Society and the Council of Europe's Oviedo Convention, which restricts heritable germline modification.
 
 [^reprogenetics-lee-m-silver-reprogenetics-third-millennium-speculation-embo-reports-2000]: Silver coined "reprogenetics" in *Remaking Eden* (1997); see his Wikipedia profile. This EMBO Reports piece (full text at [doi.org/10.1093/embo-reports/kvd096](https://doi.org/10.1093/embo-reports/kvd096)) is the most-cited short statement distinguishing individual-choice reprogenetics from coercive eugenics.
 
